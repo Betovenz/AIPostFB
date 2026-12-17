@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"inverse-surface":"#283044","on-secondary-fixed":"#40000c","error":"#ba1a1a","on-primary":"#ffffff","secondary-fixed":"#ffdada","video-accent":"#EC4899","on-error":"#ffffff","surface-container-low":"#f2f3ff","on-primary-container":"#eeefff","on-tertiary-fixed":"#002113","primary-container":"#2563eb","secondary":"#ba0035","primary-fixed-dim":"#b4c5ff","on-secondary-fixed-variant":"#920028","on-tertiary":"#ffffff","inverse-on-surface":"#eef0ff","surface-container":"#eaedff","error-container":"#ffdad6","on-secondary":"#ffffff","on-background":"#131b2e","background":"#faf8ff","primary-fixed":"#dbe1ff","workspace-bg":"#F8FAFC","outline":"#737686","status-scheduled":"#10B981","chrome-sidebar":"#0F172A","surface-tint":"#0053db","surface-bright":"#faf8ff","primary":"#004ac6","surface-container-highest":"#dae2fd","status-warning":"#F59E0B","surface-dim":"#d2d9f4","surface-pure":"#FFFFFF","on-surface":"#131b2e","chrome-card":"#1E293B","video-primary":"#E11D48","on-surface-variant":"#434655","on-error-container":"#93000a","secondary-container":"#e21e49","outline-variant":"#c3c6d7","on-secondary-container":"#fffbff","surface-variant":"#dae2fd","secondary-fixed-dim":"#ffb3b6","tertiary-container":"#007d55","inverse-primary":"#b4c5ff","on-primary-fixed-variant":"#003ea8","tertiary-fixed-dim":"#4edea3","on-tertiary-fixed-variant":"#005236","on-tertiary-container":"#bdffdb","surface":"#faf8ff","tertiary-fixed":"#6ffbbe","surface-container-high":"#e2e7ff","surface-container-lowest":"#ffffff","on-primary-fixed":"#00174b","tertiary":"#006242"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-lg":"1.5rem","space-md":"1rem","gutter-desktop":"1.5rem","margin":"1rem","space-xl":"2rem","space-xs":"0.25rem","margin-desktop":"2rem","gutter":"1.25rem"},"fontFamily":{"headline-lg":["Outfit"],"headline-lg-mobile":["Outfit"],"body-sm":["Inter"],"headline-md":["Outfit"],"code-sm":["JetBrains Mono"],"body-md":["Inter"],"headline-sm":["Outfit"],"label-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-xl":["Outfit"],"headline-xl-mobile":["Outfit"],"code-md":["JetBrains Mono"],"label-sm":["Inter"]},"fontSize":{"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-lg-mobile":["22px",{"lineHeight":"30px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"code-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-md":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}]}}}};</script></head><body class="bg-workspace-bg font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-chrome-sidebar text-white z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.12)]"><div class="flex flex-col"><div class="h-16 flex items-center px-6 gap-3"><img alt="AIPostFB Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XKams34B0Qz5qaamEWV56ufRh5TnRp0_bbtpDDRJTHTRtha4Udmjt1S-fRS7BH7L4By6iVPrFNUIHOSkoSlOwuCvIeP0bUktyIxJNLpGWk1IHYk53xwXlYQMncjqfc4BAAHgjymyB-25K7biK9tQceU08kl9RGgk7s4NgH54GLzQ7rUkPlytpFU7fnf2M3ssx9L_EkmOuFKq6uq605B9BRLiRqb0741LmeSOmlyifn_A"/><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-white">AIPostFB</span></div><nav class="flex flex-col gap-1 px-3 mt-4" data-active-classes="bg-primary-container text-on-primary font-bold rounded-xl"><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="content-studio" href="#"><span class="material-symbols-outlined text-[20px]">edit_note</span><span>Content Studio</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="schedule-queue" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>Schedule &amp; Queue</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="video-studio" href="#"><span class="material-symbols-outlined text-[20px]">movie</span><span>Video Studio</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="content-library" href="#"><span class="material-symbols-outlined text-[20px]">folder</span><span>Content Library</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="settings-api" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings &amp; API</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="system-logs" href="#"><span class="material-symbols-outlined text-[20px]">assignment</span><span>System Logs</span></a></nav></div><div class="p-4 mx-3 mb-4 rounded-xl bg-chrome-card flex flex-col gap-3"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-outline-variant uppercase tracking-wider">API Quotas</span><span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold">PRO</span></div><div class="flex flex-col gap-1"><div class="flex justify-between font-code-sm text-code-sm text-outline-variant"><span>Gemini 1.5</span><span class="text-white">68%</span></div><div class="w-full bg-slate-700 h-1.5 rounded-full overflow-hidden"><div class="bg-primary-container h-full rounded-full" style="width: 68%"></div></div></div><div class="flex flex-col gap-1"><div class="flex justify-between font-code-sm text-code-sm text-outline-variant"><span>Facebook API</span><span class="text-white">12%</span></div><div class="w-full bg-slate-700 h-1.5 rounded-full overflow-hidden"><div class="bg-status-scheduled h-full rounded-full" style="width: 12%"></div></div></div></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-pure/90 backdrop-blur-xl z-40 flex items-center justify-between px-6 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-4"><div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-container-low text-on-surface font-label-md text-label-md cursor-pointer hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[18px] text-primary">public</span><span class="font-semibold">Growth Hacks Daily</span><span class="font-code-sm text-code-sm text-on-surface-variant">(ID: 104928192)</span><span class="material-symbols-outlined text-[18px] text-outline">expand_more</span></div><div class="hidden xl:flex items-center gap-2"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium"><span class="w-2 h-2 rounded-full bg-status-scheduled animate-pulse"></span>Gemini 1.5 Active</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium"><span class="w-2 h-2 rounded-full bg-status-scheduled"></span>Facebook Page Connected</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium"><span class="w-2 h-2 rounded-full bg-status-scheduled"></span>Auto-Pilot Running (Next: 17:30)</span></div></div><div class="flex items-center gap-4"><button class="w-9 h-9 rounded-xl flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="flex items-center gap-2.5 pl-2"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOjELQw6hIst9g-ygI2B601T_1S8p9UHOpuDSAzSAfFMbTbqVmyG4NnLqSsGTknRQ_LvEzZXGCDDYPQ1zhrLhd-Eg3KkNHThVE4P7fPWyQmQMqi-MwPKN_Z7ntFrcZC_f5d6pPqwH5R6wjm7Q-njWbdtAgIBQnMeynp10GlpTDculo8fXA-SUgjcBHB26MxdVqp0oFdZeT6zoUE9m3dF2Vb9-7r0vY4PqhvCQTwxYX"/><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md font-semibold text-on-surface">Operator Admin</span><span class="font-label-sm text-label-sm text-on-surface-variant">admin@growth.io</span></div></div></div></header><main class="w-full pt-16 bg-workspace-bg"><div class="flex flex-col w-full">
+<div class="relative w-full max-w-[1600px] mx-auto px-6 py-8 flex flex-col gap-8 pb-32">
+<!-- Header / Diagnostic Status Banner -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold tracking-wider uppercase text-primary">System Architecture</span>
+<span class="text-on-surface-variant font-code-sm text-code-sm">/</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">ENV_CONFIG_V2.4</span>
+</div>
+<div class="flex items-baseline gap-3">
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">API Gateway &amp; Automation Config</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-status-scheduled font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-status-scheduled animate-pulse"></span>
+            ALL DAEMONS ONLINE
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Secure multi-engine API keys, webhook endpoints, and automated dispatch loops. Changes write directly to internal environment memory without restarting nodes.
+        </p>
+</div>
+<!-- Quick Metrics Strip -->
+<div class="flex items-center gap-3 bg-surface-pure rounded-xl p-3 shadow-sm self-start lg:self-auto">
+<div class="flex items-center gap-3 px-3 py-1">
+<div class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">speed</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Global Latency</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">142<span class="font-code-sm text-code-sm text-status-scheduled ml-0.5 font-normal">ms</span></span>
+</div>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div class="flex items-center gap-3 px-3 py-1">
+<div class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-status-scheduled">
+<span class="material-symbols-outlined text-[20px]">format_image_left</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Auth Health</span>
+<span class="font-headline-sm text-headline-sm font-bold text-status-scheduled">4/4 Valid</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Grid Content: 2-Column Responsive Layout -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
+<!-- Left Column (Primary Integrations: Gemini + Facebook) -->
+<div class="xl:col-span-7 flex flex-col gap-8">
+<!-- CARD 1: Google Gemini AI Connection -->
+<div class="bg-surface-pure rounded-xl p-6 lg:p-8 shadow-sm flex flex-col gap-6 relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-40 h-40 rounded-full bg-primary-fixed/30 blur-2xl pointer-events-none"></div>
+<!-- Card Header -->
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[24px]">psychology</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Google Gemini AI Engine</h2>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container text-primary font-semibold">CORE LLM</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Generates multi-variant copywriting, captions, and script treatments</span>
+</div>
+</div>
+<!-- Status Badge -->
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium shadow-sm">
+<span class="w-2 h-2 rounded-full bg-status-scheduled"></span>
+              Connected &amp; Verified (Latency: 142ms)
+            </span>
+</div>
+<!-- Divider Accent -->
+<div class="h-px w-full bg-surface-container-low"></div>
+<!-- Card Body Controls -->
+<div class="flex flex-col gap-5">
+<!-- API Key Input Field -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5" for="gemini-key">
+                  Gemini API Secret Key
+                  <span class="material-symbols-outlined text-[16px] text-outline" title="Stored in secure host keyring">info</span>
+</label>
+<a class="font-label-sm text-label-sm font-semibold text-primary hover:text-primary-container flex items-center gap-1 transition-colors" href="https://aistudio.google.com/app/apikey" rel="noopener noreferrer" target="_blank">
+<span>Get Free Gemini API Key</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-[20px] text-outline pointer-events-none">key</span>
+<input class="w-full bg-surface-container-low text-on-surface font-code-md text-code-md rounded-xl pl-11 pr-24 py-3 focus:outline-none focus:bg-surface-pure focus:shadow-md transition-all placeholder:text-outline" id="gemini-key" placeholder="Paste your Gemini AI Studio API key" type="password" value="AIzaSyDNq892bKx_L890uV99ZqL112aP81nmX0L"/>
+<div class="absolute right-2 flex items-center gap-1">
+<button class="p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" id="toggle-gemini-key" title="Toggle key visibility" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="px-2.5 py-1 text-label-sm font-label-sm font-semibold text-primary bg-primary-fixed hover:bg-primary-fixed-dim rounded-lg transition-colors" onclick="pingGemini()" type="button">
+                    Ping
+                  </button>
+</div>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Target Project: <span class="text-on-surface font-medium">aipostfb-production-mesh</span> • Quota tier: Tier-2 (Pay-as-you-go enabled)</span>
+</div>
+<!-- Model Selection Dropdown -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md font-semibold text-on-surface">LLM Foundation Model</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="model-selector-group">
+<!-- Option 1: Gemini 1.5 Pro -->
+<div class="model-card active p-4 rounded-xl cursor-pointer bg-surface-container transition-all flex flex-col gap-2 shadow-sm" data-model="gemini-1.5-pro">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[10px]">check</span>
+</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">Gemini 1.5 Pro</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-primary font-code-sm text-code-sm font-bold">2M Context</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Recommended for high-conversion creative copy, nuanced storytelling &amp; deep tone customization.</p>
+<div class="mt-1 flex items-center justify-between font-code-sm text-code-sm text-outline">
+<span>Avg Speed: ~1.2s</span>
+<span class="text-status-scheduled font-medium">Best Quality</span>
+</div>
+</div>
+<!-- Option 2: Gemini 1.5 Flash -->
+<div class="model-card p-4 rounded-xl cursor-pointer bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-2" data-model="gemini-1.5-flash">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded-full bg-transparent flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[10px]">circle</span>
+</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Gemini 1.5 Flash</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">1M Context</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ultra-fast generation for rapid batch scheduling, hashtag discovery, and short teaser variants.</p>
+<div class="mt-1 flex items-center justify-between font-code-sm text-code-sm text-outline">
+<span>Avg Speed: ~380ms</span>
+<span class="text-primary font-medium">Ultra Fast</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Temperature & Safety Controls Pill Strip -->
+<div class="p-3.5 rounded-xl bg-surface-container-low flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">tune</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Creative Temperature:</span>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-pure font-bold text-on-surface">0.72 (Balanced Spark)</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-status-scheduled">verified_user</span>
+<span>Safety Filters: Moderate / Production Ready</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CARD 2: Facebook Page & Graph API Configuration -->
+<div class="bg-surface-pure rounded-xl p-6 lg:p-8 shadow-sm flex flex-col gap-6 relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-surface-container-high/60 blur-3xl pointer-events-none"></div>
+<!-- Card Header -->
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-[#1877F2] text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[24px]">share</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Facebook Page &amp; Graph API</h2>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container text-[#1877F2] font-semibold">GRAPH V20.0</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Live publication channel for automated queue dispatches &amp; analytics tracking</span>
+</div>
+</div>
+<!-- Status Badge -->
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium shadow-sm">
+<span class="w-2 h-2 rounded-full bg-status-scheduled"></span>
+              Ready to Auto-Post (Page Token Valid)
+            </span>
+</div>
+<!-- Divider Accent -->
+<div class="h-px w-full bg-surface-container-low"></div>
+<!-- Connected Target Page Badge Surface -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-3.5">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm bg-surface-pure" data-alt="Modern digital marketing agency emblem featuring stylized geometric lettermark in electric cobalt blue and white, clean corporate SaaS branding" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8EKdrLsaYUmNgZuhdjoVWz9Z7UAKjX3X3n5gh5Ka-h7-baXKCrR3HfPehkAeIvtVvEVBC1gnenicQ-Gj5ysdBfw8tZj_l-m2TPCrSvxLP7Lvsc3TswdI9b3zJUOI68w6gW6lwUzLONjy9RVWBzCMS1bQTrs5tJrWmn1J1o7YBx78gHDg87Muek_NCfnqd6mWJzmrzJ3u3Hu_HOpr5be3S8cokw37XMCSIe7cMis8x"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-status-scheduled shadow-sm"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Growth Hacks Daily</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-semibold">Verified Entity</span>
+</div>
+<div class="flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant">
+<span>Page ID:</span>
+<span class="font-semibold text-on-surface">1049281923481</span>
+<span>•</span>
+<span class="text-status-scheduled">pages_manage_posts granted</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 self-end sm:self-center">
+<a class="px-3 py-2 rounded-xl bg-surface-pure hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-colors shadow-sm" href="https://developers.facebook.com/tools/explorer/" rel="noopener noreferrer" target="_blank">
+<span>Open Meta Graph API Explorer</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<button class="px-4 py-2 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-colors shadow-sm" id="test-fb-btn" onclick="testFBConnection()" type="button">
+<span class="material-symbols-outlined text-[18px]">cell_tower</span>
+<span>Test FB Connection</span>
+</button>
+</div>
+</div>
+<!-- Token Configuration Form -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5" for="fb-token">
+                  Page Access Token (Permanent System User)
+                  <span class="material-symbols-outlined text-[16px] text-outline">lock</span>
+</label>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-status-scheduled font-semibold">
+<span class="material-symbols-outlined text-[16px]">all_inclusive</span>
+                  Permanent System User Token - No Expiration
+                </span>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-[20px] text-outline pointer-events-none">vpn_key</span>
+<input class="w-full bg-surface-container-low text-on-surface font-code-md text-code-md rounded-xl pl-11 pr-24 py-3 focus:outline-none focus:bg-surface-pure focus:shadow-md transition-all" id="fb-token" placeholder="Paste Meta EAAB... Page Access Token" type="password" value="EAAO7ZB6NZAq8BO29ZA8h29b8v8b8hG0YZAq0b91qaz0109Z831bN77G8b234..."/>
+<button class="absolute right-3.5 p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" id="toggle-fb-token" title="Toggle token visibility" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Permission Scope Check Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-status-scheduled">check_circle</span>
+<span class="font-code-sm text-code-sm text-on-surface font-medium truncate">pages_show_list</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-status-scheduled">check_circle</span>
+<span class="font-code-sm text-code-sm text-on-surface font-medium truncate">pages_read_engagement</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-status-scheduled">check_circle</span>
+<span class="font-code-sm text-code-sm text-on-surface font-medium truncate">pages_manage_posts</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-status-scheduled">check_circle</span>
+<span class="font-code-sm text-code-sm text-on-surface font-medium truncate">publish_video</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (Media Integrations + Auto-Pilot Daemon + Diagnostic Box) -->
+<div class="xl:col-span-5 flex flex-col gap-8">
+<!-- CARD 3: Media & Stock Footage Integrations -->
+<div class="bg-surface-pure rounded-xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<!-- Card Header -->
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-video-primary text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[24px]">video_library</span>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Media &amp; Stock Footage</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Automated B-roll retrieval &amp; background video canvas sourcing</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-status-scheduled font-code-sm text-code-sm font-semibold">2 Active</span>
+</div>
+<div class="h-px w-full bg-surface-container-low"></div>
+<!-- Pexels Integration Item -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-[#05A081] text-white flex items-center justify-center font-bold text-[11px]">P</div>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Pexels Video API</span>
+</div>
+<span class="inline-flex items-center gap-1 text-status-scheduled font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-status-scheduled"></span>
+                Connected
+              </span>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-[18px] text-outline pointer-events-none">key</span>
+<input class="w-full bg-surface-container-low text-on-surface font-code-sm text-code-sm rounded-xl pl-10 pr-10 py-2.5 focus:outline-none focus:bg-surface-pure focus:shadow-md transition-all" id="pexels-key" type="password" value="563492ad6f91700001000001e405a41d996d420db55fae223"/>
+<button class="absolute right-3 text-on-surface-variant hover:text-on-surface" onclick="togglePasswordVisibility('pexels-key', this)" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+</div>
+<div class="flex items-center justify-between font-code-sm text-code-sm text-on-surface-variant">
+<span>Rate Limit: 200 req/hr</span>
+<span class="text-status-scheduled">184 remaining</span>
+</div>
+</div>
+<!-- Pixabay Integration Item -->
+<div class="flex flex-col gap-2.5 pt-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-[#1BA1E2] text-white flex items-center justify-center font-bold text-[11px]">PX</div>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Pixabay Footage API</span>
+</div>
+<span class="inline-flex items-center gap-1 text-status-scheduled font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-status-scheduled"></span>
+                Connected
+              </span>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-[18px] text-outline pointer-events-none">key</span>
+<input class="w-full bg-surface-container-low text-on-surface font-code-sm text-code-sm rounded-xl pl-10 pr-10 py-2.5 focus:outline-none focus:bg-surface-pure focus:shadow-md transition-all" id="pixabay-key" type="password" value="39104812-7bb8c187e1a38dfc102a9009b"/>
+<button class="absolute right-3 text-on-surface-variant hover:text-on-surface" onclick="togglePasswordVisibility('pixabay-key', this)" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+</div>
+<div class="flex items-center justify-between font-code-sm text-code-sm text-on-surface-variant">
+<span>Rate Limit: 5,000 req/hr</span>
+<span class="text-status-scheduled">4,890 remaining</span>
+</div>
+</div>
+</div>
+<!-- CARD 4: Auto-Pilot Scheduler Config -->
+<div class="bg-surface-pure rounded-xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<!-- Card Header -->
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-status-scheduled text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[24px]">schedule</span>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Auto-Pilot Scheduler Engine</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Daemon dispatch timings, cadence caps, and retry resilience</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-status-scheduled font-code-sm text-code-sm font-semibold">DAEMON RUNNING</span>
+</div>
+<div class="h-px w-full bg-surface-container-low"></div>
+<!-- Scheduler Form Controls -->
+<div class="flex flex-col gap-5">
+<!-- Timezone Selector -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5" for="scheduler-timezone">
+<span class="material-symbols-outlined text-[18px] text-primary">public</span>
+                Target Timezone &amp; Publishing Region
+              </label>
+<div class="relative">
+<select class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-xl px-4 py-3 appearance-none focus:outline-none focus:bg-surface-pure focus:shadow-md transition-all cursor-pointer font-medium" id="scheduler-timezone">
+<option selected="" value="Asia/Bangkok">Asia/Bangkok (UTC+07:00) - Current Page Target</option>
+<option value="Asia/Singapore">Asia/Singapore (UTC+08:00)</option>
+<option value="Asia/Tokyo">Asia/Tokyo (UTC+09:00)</option>
+<option value="America/New_York">America/New_York (UTC-05:00)</option>
+<option value="America/Los_Angeles">America/Los_Angeles (UTC-08:00)</option>
+<option value="Europe/London">Europe/London (UTC+00:00)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Server Clock Sync: <span class="font-medium text-on-surface" id="current-clock-sync">2025-05-18 16:42:19 ICT</span></span>
+</div>
+<!-- Daily Post Frequency Slider / Number Input -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5" for="post-frequency-input">
+<span class="material-symbols-outlined text-[18px] text-primary">repeat</span>
+                  Daily Post Frequency Default
+                </label>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-surface-container text-primary font-code-md text-code-md font-bold">
+<span id="freq-display-val">5</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">posts / day</span>
+</div>
+</div>
+<!-- Interactive Range Bar -->
+<div class="flex flex-col gap-1.5">
+<input class="w-full accent-primary h-2 bg-surface-container-low rounded-lg cursor-pointer transition-all" id="post-frequency-input" max="12" min="1" oninput="updateFrequencyDisplay(this.value)" type="range" value="5"/>
+<div class="flex justify-between font-code-sm text-code-sm text-outline px-1">
+<span>1 post (Conservative)</span>
+<span class="font-medium text-primary">5 posts (Optimal)</span>
+<span>12 posts (Aggressive)</span>
+</div>
+</div>
+</div>
+<!-- Auto-Retry Toggle Container -->
+<div class="p-4 rounded-xl bg-surface-container-low flex items-center justify-between gap-4">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-on-surface">Auto-retry failed posts</span>
+<span class="px-2 py-0.5 rounded bg-emerald-100 text-status-scheduled font-code-sm text-code-sm font-semibold">Enabled</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Automatically reapplies exponential backoff on Meta 500 error code</span>
+<span class="font-code-sm text-code-sm text-primary font-medium mt-1">Configured: Max 3 retries (Intervals: 2m, 8m, 30m)</span>
+</div>
+<!-- Switch -->
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" id="retry-toggle" type="checkbox"/>
+<div class="w-14 h-8 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[4px] after:left-[4px] after:bg-white after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-status-scheduled"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Live Visual Verification Card (Graphic Anchor) -->
+<div class="p-6 rounded-xl bg-chrome-sidebar text-white shadow-md flex flex-col gap-4 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-status-scheduled"></span>
+<span class="font-code-sm text-code-sm font-semibold tracking-wider uppercase text-outline-variant">Live Heartbeat Mesh</span>
+</div>
+<span class="font-code-sm text-code-sm text-outline-variant">UPTIME 99.98%</span>
+</div>
+<!-- Inline SVG Pulse / Sparkline Graphic -->
+<div class="h-16 w-full flex items-center">
+<svg class="w-full h-full text-status-scheduled" fill="none" preserveaspectratio="none" viewbox="0 0 400 60">
+<path d="M0 30 L50 30 L65 10 L80 50 L95 30 L160 30 L175 18 L190 42 L205 30 L270 30 L285 5 L300 55 L315 30 L400 30" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M0 30 L50 30 L65 10 L80 50 L95 30 L160 30 L175 18 L190 42 L205 30 L270 30 L285 5 L300 55 L315 30 L400 30 L400 60 L0 60 Z" fill="currentColor" fill-opacity="0.08"></path>
+</svg>
+</div>
+<div class="flex items-center justify-between font-code-sm text-code-sm text-outline-variant">
+<span>Daemon Process PID: 4091</span>
+<span class="text-white">Active Queue Size: <span class="text-status-scheduled font-bold">18 scheduled</span></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Save Bar (CRITICAL REQUIREMENT) -->
+<div class="fixed bottom-0 left-64 right-0 bg-surface-pure/95 backdrop-blur-xl z-30 px-8 py-4 shadow-[0_-4px_25px_rgba(15,23,42,0.08)] flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">sync</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-on-surface">Live Runtime Synchronization</span>
+<span class="w-2 h-2 rounded-full bg-status-scheduled"></span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant flex items-center gap-1.5">
+<span>Last written to <code class="bg-surface-container px-1 py-0.5 rounded text-on-surface">.env</code>:</span>
+<span class="font-medium text-on-surface" id="last-saved-time">Today at 16:38:12 ICT</span>
+</span>
+</div>
+</div>
+<div class="flex items-center gap-3 w-full sm:w-auto justify-end">
+<button class="px-4 py-2.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-semibold transition-colors" onclick="resetDefaults()" type="button">
+          Discard Changes
+        </button>
+<button class="px-6 py-2.5 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all active:scale-[0.99]" id="save-env-btn" onclick="saveEnvironmentSettings()" type="button">
+<span class="material-symbols-outlined text-[20px]">save</span>
+<span>Save Settings to .env (Instant Live Reload)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Inline Micro-interactions Script -->
+<script>
+    // Password toggle handler for Gemini
+    const geminiKeyInput = document.getElementById('gemini-key');
+    const toggleGeminiBtn = document.getElementById('toggle-gemini-key');
+    if (toggleGeminiBtn && geminiKeyInput) {
+      toggleGeminiBtn.addEventListener('click', () => {
+        const isPassword = geminiKeyInput.type === 'password';
+        geminiKeyInput.type = isPassword ? 'text' : 'password';
+        toggleGeminiBtn.innerHTML = `<span class="material-symbols-outlined text-[18px]">${isPassword ? 'visibility_off' : 'visibility'}</span>`;
+      });
+    }
+
+    // Password toggle handler for Facebook Token
+    const fbTokenInput = document.getElementById('fb-token');
+    const toggleFbBtn = document.getElementById('toggle-fb-token');
+    if (toggleFbBtn && fbTokenInput) {
+      toggleFbBtn.addEventListener('click', () => {
+        const isPassword = fbTokenInput.type === 'password';
+        fbTokenInput.type = isPassword ? 'text' : 'password';
+        toggleFbBtn.innerHTML = `<span class="material-symbols-outlined text-[18px]">${isPassword ? 'visibility_off' : 'visibility'}</span>`;
+      });
+    }
+
+    // Generic password toggle
+    function togglePasswordVisibility(inputId, btnElement) {
+      const input = document.getElementById(inputId);
+      if (!input) return;
+      const isPassword = input.type === 'password';
+      input.type = isPassword ? 'text' : 'password';
+      btnElement.innerHTML = `<span class="material-symbols-outlined text-[16px]">${isPassword ? 'visibility_off' : 'visibility'}</span>`;
+    }
+
+    // Model Selector Card Radio Logic
+    const modelCards = document.querySelectorAll('.model-card');
+    modelCards.forEach(card => {
+      card.addEventListener('click', () => {
+        modelCards.forEach(c => {
+          c.classList.remove('active', 'bg-surface-container', 'shadow-sm');
+          c.classList.add('bg-surface-container-low');
+          const circle = c.querySelector('.rounded-full');
+          if (circle) {
+            circle.className = 'w-3.5 h-3.5 rounded-full bg-transparent flex items-center justify-center text-outline';
+            circle.innerHTML = '<span class="material-symbols-outlined text-[10px]">circle</span>';
+          }
+        });
+        card.classList.add('active', 'bg-surface-container', 'shadow-sm');
+        card.classList.remove('bg-surface-container-low');
+        const activeCircle = card.querySelector('.rounded-full');
+        if (activeCircle) {
+          activeCircle.className = 'w-3.5 h-3.5 rounded-full bg-primary flex items-center justify-center text-white';
+          activeCircle.innerHTML = '<span class="material-symbols-outlined text-[10px]">check</span>';
+        }
+      });
+    });
+
+    // Update Frequency slider number
+    function updateFrequencyDisplay(val) {
+      const disp = document.getElementById('freq-display-val');
+      if (disp) disp.innerText = val;
+    }
+
+    // Ping Gemini test feedback
+    function pingGemini() {
+      const btn = event.currentTarget;
+      const originalText = btn.innerText;
+      btn.innerText = 'Pinging...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerText = '142ms ✓';
+        setTimeout(() => {
+          btn.innerText = originalText;
+          btn.disabled = false;
+        }, 2000);
+      }, 500);
+    }
+
+    // Test Facebook connection simulation
+    function testFBConnection() {
+      const btn = document.getElementById('test-fb-btn');
+      if (!btn) return;
+      const originalHtml = btn.innerHTML;
+      btn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Verifying...</span>`;
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">verified</span><span>Token Healthy!</span>`;
+        btn.classList.remove('bg-primary-container', 'hover:bg-primary');
+        btn.classList.add('bg-status-scheduled', 'hover:bg-emerald-600');
+
+        setTimeout(() => {
+          btn.innerHTML = originalHtml;
+          btn.classList.add('bg-primary-container', 'hover:bg-primary');
+          btn.classList.remove('bg-status-scheduled', 'hover:bg-emerald-600');
+          btn.disabled = false;
+        }, 2500);
+      }, 800);
+    }
+
+    // Save Environment Settings Simulation
+    function saveEnvironmentSettings() {
+      const btn = document.getElementById('save-env-btn');
+      const timeDisplay = document.getElementById('last-saved-time');
+      if (!btn) return;
+      
+      const origHtml = btn.innerHTML;
+      btn.innerHTML = `<span class="material-symbols-outlined text-[20px] animate-spin">sync</span><span>Flushing to .env...</span>`;
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined text-[20px]">done_all</span><span>Saved &amp; Reloaded!</span>`;
+        btn.classList.remove('bg-primary-container', 'hover:bg-primary');
+        btn.classList.add('bg-status-scheduled', 'hover:bg-emerald-600');
+
+        // Update timestamp
+        const now = new Date();
+        const formatted = `Today at ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')} ICT`;
+        if (timeDisplay) timeDisplay.innerText = formatted;
+
+        setTimeout(() => {
+          btn.innerHTML = origHtml;
+          btn.classList.add('bg-primary-container', 'hover:bg-primary');
+          btn.classList.remove('bg-status-scheduled', 'hover:bg-emerald-600');
+          btn.disabled = false;
+        }, 2000);
+      }, 900);
+    }
+
+    // Reset Defaults handler
+    function resetDefaults() {
+      if (confirm('Revert unsaved settings changes to last written .env state?')) {
+        updateFrequencyDisplay(5);
+        const freqSlider = document.getElementById('post-frequency-input');
+        if (freqSlider) freqSlider.value = 5;
+      }
+    }
+  </script>
+</div></main></div></body></html>

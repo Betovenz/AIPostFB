@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"inverse-surface":"#283044","on-secondary-fixed":"#40000c","error":"#ba1a1a","on-primary":"#ffffff","secondary-fixed":"#ffdada","video-accent":"#EC4899","on-error":"#ffffff","surface-container-low":"#f2f3ff","on-primary-container":"#eeefff","on-tertiary-fixed":"#002113","primary-container":"#2563eb","secondary":"#ba0035","primary-fixed-dim":"#b4c5ff","on-secondary-fixed-variant":"#920028","on-tertiary":"#ffffff","inverse-on-surface":"#eef0ff","surface-container":"#eaedff","error-container":"#ffdad6","on-secondary":"#ffffff","on-background":"#131b2e","background":"#faf8ff","primary-fixed":"#dbe1ff","workspace-bg":"#F8FAFC","outline":"#737686","status-scheduled":"#10B981","chrome-sidebar":"#0F172A","surface-tint":"#0053db","surface-bright":"#faf8ff","primary":"#004ac6","surface-container-highest":"#dae2fd","status-warning":"#F59E0B","surface-dim":"#d2d9f4","surface-pure":"#FFFFFF","on-surface":"#131b2e","chrome-card":"#1E293B","video-primary":"#E11D48","on-surface-variant":"#434655","on-error-container":"#93000a","secondary-container":"#e21e49","outline-variant":"#c3c6d7","on-secondary-container":"#fffbff","surface-variant":"#dae2fd","secondary-fixed-dim":"#ffb3b6","tertiary-container":"#007d55","inverse-primary":"#b4c5ff","on-primary-fixed-variant":"#003ea8","tertiary-fixed-dim":"#4edea3","on-tertiary-fixed-variant":"#005236","on-tertiary-container":"#bdffdb","surface":"#faf8ff","tertiary-fixed":"#6ffbbe","surface-container-high":"#e2e7ff","surface-container-lowest":"#ffffff","on-primary-fixed":"#00174b","tertiary":"#006242"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-lg":"1.5rem","space-md":"1rem","gutter-desktop":"1.5rem","margin":"1rem","space-xl":"2rem","space-xs":"0.25rem","margin-desktop":"2rem","gutter":"1.25rem"},"fontFamily":{"headline-lg":["Outfit"],"headline-lg-mobile":["Outfit"],"body-sm":["Inter"],"headline-md":["Outfit"],"code-sm":["JetBrains Mono"],"body-md":["Inter"],"headline-sm":["Outfit"],"label-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-xl":["Outfit"],"headline-xl-mobile":["Outfit"],"code-md":["JetBrains Mono"],"label-sm":["Inter"]},"fontSize":{"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-lg-mobile":["22px",{"lineHeight":"30px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"code-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-md":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}]}}}};</script></head><body class="bg-workspace-bg font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-chrome-sidebar text-white z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.12)]"><div class="flex flex-col"><div class="h-16 flex items-center px-6 gap-3"><img alt="AIPostFB Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XKams34B0Qz5qaamEWV56ufRh5TnRp0_bbtpDDRJTHTRtha4Udmjt1S-fRS7BH7L4By6iVPrFNUIHOSkoSlOwuCvIeP0bUktyIxJNLpGWk1IHYk53xwXlYQMncjqfc4BAAHgjymyB-25K7biK9tQceU08kl9RGgk7s4NgH54GLzQ7rUkPlytpFU7fnf2M3ssx9L_EkmOuFKq6uq605B9BRLiRqb0741LmeSOmlyifn_A"/><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-white">AIPostFB</span></div><nav class="flex flex-col gap-1 px-3 mt-4" data-active-classes="bg-primary-container text-on-primary font-bold rounded-xl"><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="content-studio" href="#"><span class="material-symbols-outlined text-[20px]">edit_note</span><span>Content Studio</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="schedule-queue" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>Schedule &amp; Queue</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="video-studio" href="#"><span class="material-symbols-outlined text-[20px]">movie</span><span>Video Studio</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="content-library" href="#"><span class="material-symbols-outlined text-[20px]">folder</span><span>Content Library</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="settings-api" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings &amp; API</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-outline-variant hover:bg-chrome-card hover:text-white transition-colors font-label-md text-label-md" data-path="system-logs" href="#"><span class="material-symbols-outlined text-[20px]">assignment</span><span>System Logs</span></a></nav></div><div class="p-4 mx-3 mb-4 rounded-xl bg-chrome-card flex flex-col gap-3"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-outline-variant uppercase tracking-wider">API Quotas</span><span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold">PRO</span></div><div class="flex flex-col gap-1"><div class="flex justify-between font-code-sm text-code-sm text-outline-variant"><span>Gemini 1.5</span><span class="text-white">68%</span></div><div class="w-full bg-slate-700 h-1.5 rounded-full overflow-hidden"><div class="bg-primary-container h-full rounded-full" style="width: 68%"></div></div></div><div class="flex flex-col gap-1"><div class="flex justify-between font-code-sm text-code-sm text-outline-variant"><span>Facebook API</span><span class="text-white">12%</span></div><div class="w-full bg-slate-700 h-1.5 rounded-full overflow-hidden"><div class="bg-status-scheduled h-full rounded-full" style="width: 12%"></div></div></div></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-pure/90 backdrop-blur-xl z-40 flex items-center justify-between px-6 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-4"><div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-container-low text-on-surface font-label-md text-label-md cursor-pointer hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[18px] text-primary">public</span><span class="font-semibold">Growth Hacks Daily</span><span class="font-code-sm text-code-sm text-on-surface-variant">(ID: 104928192)</span><span class="material-symbols-outlined text-[18px] text-outline">expand_more</span></div><div class="hidden xl:flex items-center gap-2"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium"><span class="w-2 h-2 rounded-full bg-status-scheduled animate-pulse"></span>Gemini 1.5 Active</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium"><span class="w-2 h-2 rounded-full bg-status-scheduled"></span>Facebook Page Connected</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-medium"><span class="w-2 h-2 rounded-full bg-status-scheduled"></span>Auto-Pilot Running (Next: 17:30)</span></div></div><div class="flex items-center gap-4"><button class="w-9 h-9 rounded-xl flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="flex items-center gap-2.5 pl-2"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOjELQw6hIst9g-ygI2B601T_1S8p9UHOpuDSAzSAfFMbTbqVmyG4NnLqSsGTknRQ_LvEzZXGCDDYPQ1zhrLhd-Eg3KkNHThVE4P7fPWyQmQMqi-MwPKN_Z7ntFrcZC_f5d6pPqwH5R6wjm7Q-njWbdtAgIBQnMeynp10GlpTDculo8fXA-SUgjcBHB26MxdVqp0oFdZeT6zoUE9m3dF2Vb9-7r0vY4PqhvCQTwxYX"/><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md font-semibold text-on-surface">Operator Admin</span><span class="font-label-sm text-label-sm text-on-surface-variant">admin@growth.io</span></div></div></div></header><main class="w-full pt-16 bg-workspace-bg"><div class="flex flex-col w-full">
+<div class="p-6 md:p-8 flex flex-col gap-8 max-w-[1600px] mx-auto w-full">
+<!-- Top Section: Daily Posting Slots Strip -->
+<section class="flex flex-col gap-4">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[28px]">schedule</span>
+<h1 class="font-headline-md text-headline-md text-on-surface">Daily Peak-Hour Slots</h1>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-code-sm text-code-sm font-semibold">5 Configured</span>
+</div>
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-container-high text-primary font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">auto_awesome</span>
+<span>10 posts will automatically fill Today (3 remaining) and Tomorrow (5 slots)</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-primary-container text-on-primary font-label-md text-label-md hover:bg-surface-tint shadow-sm transition-all duration-150" id="add-slot-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add New Slot</span>
+</button>
+</div>
+</div>
+<!-- 5 Interactive Slot Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-3.5">
+<!-- Card 1 -->
+<div class="relative bg-surface-pure rounded-xl p-4 shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-code-md font-bold text-on-surface">08:30</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Morning Kickoff</span>
+</div>
+<button class="text-outline-variant hover:text-on-surface transition-colors p-1 rounded-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<div class="my-3">
+<p class="font-label-md text-label-md font-medium text-on-surface truncate">5 Morning Micro-Habits for Leaders</p>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Post #89</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+              Published
+            </span>
+<span class="font-code-sm text-code-sm text-outline-variant">08:30:12</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="relative bg-surface-pure rounded-xl p-4 shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-code-md font-bold text-on-surface">11:45</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Lunch Break</span>
+</div>
+<button class="text-outline-variant hover:text-on-surface transition-colors p-1 rounded-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<div class="my-3">
+<p class="font-label-md text-label-md font-medium text-on-surface truncate">SaaS Pricing Benchmark 2025</p>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Post #90</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+              Published
+            </span>
+<span class="font-code-sm text-code-sm text-outline-variant">11:45:04</span>
+</div>
+</div>
+<!-- Card 3 (Next Up - Pulsing) -->
+<div class="relative bg-surface-pure rounded-xl p-4 shadow-[0_4px_24px_rgba(37,99,235,0.12)] flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-code-md font-bold text-primary">14:00</span>
+<span class="text-primary font-label-sm text-label-sm font-medium">Afternoon Focus</span>
+</div>
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary-container"></span>
+</span>
+</div>
+<div class="my-3">
+<p class="font-label-md text-label-md font-semibold text-on-surface truncate">Deep Work vs Shallow Work</p>
+<span class="font-code-sm text-code-sm text-primary font-medium">Auto-dispatch armed</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px] animate-spin">sync</span>
+              Next Up in 42 mins
+            </span>
+<button class="font-label-sm text-label-sm text-primary hover:underline font-medium" type="button">Preview</button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="relative bg-surface-pure rounded-xl p-4 shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-code-md font-bold text-on-surface">17:30</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Commute / Evening</span>
+</div>
+<button class="text-outline-variant hover:text-on-surface transition-colors p-1 rounded-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<div class="my-3">
+<p class="font-label-md text-label-md font-medium text-on-surface truncate">Why Rest is Productive</p>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Slot 4 Allocation</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-50 text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">alarm</span>
+              Scheduled
+            </span>
+<span class="font-code-sm text-code-sm text-outline-variant">Today</span>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="relative bg-surface-pure rounded-xl p-4 shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-code-md font-bold text-on-surface">20:00</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Prime Time Chill</span>
+</div>
+<button class="text-outline-variant hover:text-on-surface transition-colors p-1 rounded-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<div class="my-3">
+<p class="font-label-md text-label-md font-medium text-on-surface truncate">Weekly Reflection Checklist</p>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Slot 5 Allocation</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-50 text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">alarm</span>
+              Scheduled
+            </span>
+<span class="font-code-sm text-code-sm text-outline-variant">Today</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Section: Queue List & Calendar View -->
+<section class="flex flex-col gap-4">
+<!-- Controls & Views Header -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
+<!-- View Switcher Tabs -->
+<div class="flex items-center p-1 bg-surface-container rounded-xl w-fit">
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-surface-pure text-primary font-label-md text-label-md font-semibold shadow-sm transition-all" id="tab-table" type="button">
+<span class="material-symbols-outlined text-[18px]">table_rows</span>
+<span>Table View</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-all" id="tab-kanban" type="button">
+<span class="material-symbols-outlined text-[18px]">view_kanban</span>
+<span>Kanban Cards</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-all" id="tab-calendar" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Monthly Calendar</span>
+</button>
+</div>
+<!-- Search and Filters -->
+<div class="flex flex-wrap items-center gap-2.5">
+<div class="relative min-w-[240px] flex-1 sm:flex-none">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-[18px] text-outline">search</span>
+<input class="w-full pl-9 pr-3 py-1.5 bg-surface-pure rounded-xl text-on-surface font-body-md text-body-md placeholder:text-outline-variant shadow-sm focus:outline-none focus:ring-2 focus:ring-primary/20" placeholder="Search topic or hook..." type="text"/>
+</div>
+<!-- Status Filter Chips -->
+<div class="flex items-center gap-1.5 p-1 bg-surface-container rounded-xl">
+<button class="px-3 py-1 rounded-lg bg-surface-pure text-primary font-label-sm text-label-sm font-semibold shadow-xs">All (14)</button>
+<button class="px-3 py-1 rounded-lg text-on-surface-variant font-label-sm text-label-sm hover:text-on-surface">Pending (8)</button>
+<button class="px-3 py-1 rounded-lg text-on-surface-variant font-label-sm text-label-sm hover:text-on-surface">Published (5)</button>
+<button class="px-3 py-1 rounded-lg text-on-surface-variant font-label-sm text-label-sm hover:text-on-surface">Failed (1)</button>
+</div>
+</div>
+</div>
+<!-- Batch Action Bar -->
+<div class="flex flex-wrap items-center justify-between gap-3 p-3 bg-surface-pure rounded-xl shadow-sm">
+<div class="flex items-center gap-3">
+<label class="flex items-center gap-2 cursor-pointer select-none pl-1">
+<input class="w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" id="select-all" type="checkbox"/>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Select All (14)</span>
+</label>
+<span class="text-outline-variant font-body-sm text-body-sm hidden sm:inline">•</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant hidden sm:inline" id="selected-count">0 selected</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-error hover:bg-error-container hover:text-on-error-container font-label-sm text-label-sm font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">delete</span>
+<span>Delete Selected</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-video-primary hover:bg-pink-50 font-label-sm text-label-sm font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">movie</span>
+<span>Send Selected to Video Studio</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container font-label-sm text-label-sm font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-status-warning">bolt</span>
+<span>Auto-Rebalance Slots</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container font-label-sm text-label-sm font-medium transition-colors" title="Refresh" type="button">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>Refresh Queue</span>
+</button>
+</div>
+</div>
+<!-- Modern High-Fidelity Data Table -->
+<div class="bg-surface-pure rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-4 w-10"></th>
+<th class="py-3 px-4">Scheduled Slot</th>
+<th class="py-3 px-4">Media</th>
+<th class="py-3 px-4">Topic Hook &amp; Snippet</th>
+<th class="py-3 px-4">Type</th>
+<th class="py-3 px-4">Status</th>
+<th class="py-3 px-4 text-right">Quick Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low">
+<!-- Row 1: Upcoming in 42 mins -->
+<tr class="hover:bg-surface-container-low/40 transition-colors group">
+<td class="py-3.5 px-4">
+<input class="row-checkbox w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container-high text-primary font-code-sm text-code-sm font-bold w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                      Today, 14:00 (Slot 3)
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Peak Afternoon Traffic</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden relative shadow-xs flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" data-alt="High tech minimalist productivity desk with split screen lighting showing deep focus workspace and subtle glowing blue accents, cinematic render style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA19DYl-mwN2Pa91CcahsgGO8xlYC19rCoe0oy3_9QZxXWvJpZr63rU_PIT0wdMeZK2ewIE3AV7ZU_MQa2OEndMcD-ZrSB622EkTBy5ro3pTdqdg75FMJc8YK5xZiGncmOpYGnkKGxdXK5gjU8KBJnykvtrpK-_2zgeL0jAm5LVUQ_IR_ylLKGAQvnvvOgK43V9aOtLREZIYSya8IKqBDPFzWcK2qvoaZFNbFVo7Vzl"/>
+</div>
+</td>
+<td class="py-3.5 px-4 min-w-[260px] max-w-[420px]">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors truncate">Deep Work vs Shallow Work</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Most knowledge workers waste 4.2 hours a day on pseudo-tasks. Here is how to reclaim extreme cognitive focus using 90-minute sprints...</p>
+<span class="font-code-sm text-code-sm text-outline-variant">#Productivity #DeepWork #Leadership</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-pink-50 text-video-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">movie</span>
+                    Reel
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">hourglass_top</span>
+                    Pending
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Preview Simulator" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-status-scheduled hover:bg-emerald-50 transition-colors" title="Publish Now" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Post" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" title="Delete" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors group">
+<td class="py-3.5 px-4">
+<input class="row-checkbox w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-code-sm text-code-sm font-bold w-fit">
+                      Today, 17:30 (Slot 4)
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Commute / Evening Catchup</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden relative shadow-xs flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" data-alt="Serene architectural terrace with sunset twilight glow, clean scandinavian aesthetic, warm ambient lights, editorial photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMmTVFnkSbk9pXJl8EA30tcCLTYXLSJYAhb1ec80100nyjrKpg5Wv2rWHf9Ee3ZJuoc3SsxTTR1Z_-GwXs9UcMZ741-4jysJoF8lMEuYMmboPhENO6LPgNCKygR89E5wVv_IJx2SYW4cQEAghCJ2OdYL3h46cPXb3df9yZHpUIrDELhhscBdPcCNBvS7jsrQsyhv4VGnWtTIiEJRfCg9FoqWYGW98BVNs3G5pksaCh"/>
+</div>
+</td>
+<td class="py-3.5 px-4 min-w-[260px] max-w-[420px]">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors truncate">Why Rest is Productive</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Neuroscience reveals your default mode network synthesizes complex solutions when you step away from screens...</p>
+<span class="font-code-sm text-code-sm text-outline-variant">#Wellbeing #Mindset #HighPerformance</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-blue-50 text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">image</span>
+                    Banner
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">hourglass_top</span>
+                    Pending
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Preview Simulator" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-status-scheduled hover:bg-emerald-50 transition-colors" title="Publish Now" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Post" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" title="Delete" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors group">
+<td class="py-3.5 px-4">
+<input class="row-checkbox w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-code-sm text-code-sm font-bold w-fit">
+                      Today, 20:00 (Slot 5)
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Prime Evening Reach</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden relative shadow-xs flex-shrink-0 bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">format_quote</span>
+</div>
+</td>
+<td class="py-3.5 px-4 min-w-[260px] max-w-[420px]">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors truncate">Weekly Reflection Checklist</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">3 brutal questions every solo creator must answer before closing their laptop on Friday night...</p>
+<span class="font-code-sm text-code-sm text-outline-variant">#CreatorEconomy #SelfAudit #Focus</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-purple-50 text-indigo-700 font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">article</span>
+                    Text
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">hourglass_top</span>
+                    Pending
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Preview Simulator" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-status-scheduled hover:bg-emerald-50 transition-colors" title="Publish Now" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Post" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" title="Delete" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Published Earlier Today -->
+<tr class="hover:bg-surface-container-low/40 transition-colors group opacity-85">
+<td class="py-3.5 px-4">
+<input class="row-checkbox w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 text-status-scheduled font-code-sm text-code-sm font-bold w-fit">
+                      Today, 11:45 (Slot 2)
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Delivered at 11:45:04</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden relative shadow-xs flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Modern 3D financial charts and metric dashboard floating in deep slate air with subtle neon green graphs, sharp editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbAI85Tw2YeVm_UYz_RGphbdvHrf0WGaH__kW7IG8JsjYfg6P_Ai9NxXQt9SzuxdEiuNkoSqZBAthPtWJK0Lgf2va20BCq0778FoRs6jzvBwA4wm30MYG8Gy6YoXKqWpGLSKmrXFlWiLunpUiOj3d07dBoFKB7uug6F2W5SWbqsalr1VDKg0VdDgRjqDv-Awtop7p1SUV1eFQMaacQKeGgoIRmNKishjoGpTECemE2"/>
+</div>
+</td>
+<td class="py-3.5 px-4 min-w-[260px] max-w-[420px]">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors truncate">SaaS Pricing Benchmark 2025</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Analyzed 420 ARR companies. Usage-based pricing models outpaced fixed tiers by 34% in net dollar retention...</p>
+<span class="font-code-sm text-code-sm text-outline-variant">#SaaS #Pricing #GrowthMetrics</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-blue-50 text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">image</span>
+                    Banner
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                    Published
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Live on Facebook" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="View Analytics" type="button">
+<span class="material-symbols-outlined text-[18px]">insights</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Published Earlier (Morning) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors group opacity-85">
+<td class="py-3.5 px-4">
+<input class="row-checkbox w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 text-status-scheduled font-code-sm text-code-sm font-bold w-fit">
+                      Today, 08:30 (Slot 1)
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Delivered at 08:30:12</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden relative shadow-xs flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Minimalist sunrise silhouette with coffee cup and modern notebook on raw oak wood table, crisp morning light, high resolution studio shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjveBVdKw_uhZ_2oJESti99qnbqGf6up9WTr2zBaVkDeWhUBLz8klLLuUDFZFIPRACvWyWGzqVzh58-__csljQeonCOqdbfrmctdK65B9-oCcUBfW3bx3bTqiANztYwwECj2uQvlnhfCCyzq3eXvk1mN-BBzjLxT0Z-DtN-o1FQpu0P81GnFfo__YOPR8Dpwd_T82pE3OD47uYt3f4X06TiC2ydrazj3T6wg2GM9ng"/>
+</div>
+</td>
+<td class="py-3.5 px-4 min-w-[260px] max-w-[420px]">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors truncate">5 Morning Micro-Habits for Leaders</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Start small: no push notifications before 9 AM, 10-minute mental rehearsal, and hydration triggers...</p>
+<span class="font-code-sm text-code-sm text-outline-variant">#MorningRoutine #LeadershipTips</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-pink-50 text-video-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">movie</span>
+                    Reel
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-status-scheduled font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                    Published
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Live on Facebook" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="View Analytics" type="button">
+<span class="material-symbols-outlined text-[18px]">insights</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: Failed Post example with Retry -->
+<tr class="hover:bg-surface-container-low/40 transition-colors group bg-red-50/20">
+<td class="py-3.5 px-4">
+<input class="row-checkbox w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-red-50 text-error font-code-sm text-code-sm font-bold w-fit">
+                      Yesterday, 20:00 (Slot 5)
+                    </span>
+<span class="font-body-sm text-body-sm text-error mt-0.5">Token expired error</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden relative shadow-xs flex-shrink-0 bg-surface-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[26px]">warning</span>
+</div>
+</td>
+<td class="py-3.5 px-4 min-w-[260px] max-w-[420px]">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors truncate">Building a Second Brain in Obsidian</span>
+<p class="font-body-sm text-body-sm text-error line-clamp-1">FB Graph API error: OAuth "Permissions error [code 190]". Token automatically refreshed.</p>
+<span class="font-code-sm text-code-sm text-outline-variant">#KnowledgeManagement #Obsidian</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-blue-50 text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">image</span>
+                    Banner
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-50 text-error font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                    Failed
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm font-medium hover:bg-surface-tint shadow-xs transition-colors" title="Retry Dispatch" type="button">
+<span class="material-symbols-outlined text-[14px]">replay</span>
+<span>Retry</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" title="Delete" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 7: Tomorrow Slot 1 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors group">
+<td class="py-3.5 px-4">
+<input class="row-checkbox w-4 h-4 rounded text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-code-sm text-code-sm font-bold w-fit">
+                      Tomorrow, 08:30 (Slot 1)
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Morning Kickoff</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden relative shadow-xs flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" data-alt="Futuristic cybernetic interface showing real time neural network optimization flow, clean corporate cobalt blue ambient tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqI8a7QL5lFRBKRNcU3OH1951BwlpKSBn3fWFYBsSUfWfW_WlC9aGhfAsEP11LIVgGHeekIbeHGFFfbJ7wp7v47LJ-si5-1H35c_gwVSvZ9gfCRj4SIvHPWIuF129x_tJ_TCE7TwlYI858bURWEvZQe79nuqEnSHZx4Uf-fr_QODLcbSRnrAeaF1n5bJPcyvXlqO5AwBO84wg1wyFs-VNxz3gHwIo3a36CxDTqCx1_"/>
+</div>
+</td>
+<td class="py-3.5 px-4 min-w-[260px] max-w-[420px]">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors truncate">AI Prompt Engineering 2.0</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Stop writing paragraphs. Structured JSON schemas and multi-shot reasoning turn Gemini 1.5 into an autonomous research team...</p>
+<span class="font-code-sm text-code-sm text-outline-variant">#AIAutomation #PromptEngineering</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-pink-50 text-video-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">movie</span>
+                    Reel
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">alarm</span>
+                    Scheduled
+                  </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Preview Simulator" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-status-scheduled hover:bg-emerald-50 transition-colors" title="Publish Now" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Post" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" title="Delete" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Clean Pagination and Summary Footer -->
+<div class="p-4 bg-surface-pure flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-status-scheduled">verified</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">14 queued posts covering the next 3 days</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">(Buffer Health: 96% optimal)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant mr-2">Showing 1 - 7 of 14</span>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline-variant hover:bg-surface-container-low hover:text-on-surface disabled:opacity-30" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<div class="flex items-center gap-1 font-label-sm text-label-sm">
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-bold">1</button>
+<button class="w-8 h-8 rounded-lg hover:bg-surface-container text-on-surface">2</button>
+</div>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface hover:bg-surface-container-low" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script>
+  // Quick micro-interactions for batch selection and view toggling
+  const selectAll = document.getElementById('select-all');
+  const checkboxes = document.querySelectorAll('.row-checkbox');
+  const countLabel = document.getElementById('selected-count');
+
+  function updateCount() {
+    const checkedCount = document.querySelectorAll('.row-checkbox:checked').length;
+    if (countLabel) {
+      countLabel.textContent = `${checkedCount} selected`;
+      countLabel.classList.toggle('text-primary', checkedCount > 0);
+      countLabel.classList.toggle('font-bold', checkedCount > 0);
+    }
+    if (selectAll) {
+      selectAll.checked = checkedCount > 0 && checkedCount === checkboxes.length;
+      selectAll.indeterminate = checkedCount > 0 && checkedCount < checkboxes.length;
+    }
+  }
+
+  if (selectAll) {
+    selectAll.addEventListener('change', (e) => {
+      checkboxes.forEach(cb => cb.checked = e.target.checked);
+      updateCount();
+    });
+  }
+
+  checkboxes.forEach(cb => {
+    cb.addEventListener('change', updateCount);
+  });
+
+  // View switch tab toggling presentation
+  const tabs = ['tab-table', 'tab-kanban', 'tab-calendar'];
+  tabs.forEach(tabId => {
+    const el = document.getElementById(tabId);
+    if (!el) return;
+    el.addEventListener('click', () => {
+      tabs.forEach(t => {
+        const item = document.getElementById(t);
+        if (item) {
+          item.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-all';
+        }
+      });
+      el.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-surface-pure text-primary font-label-md text-label-md font-semibold shadow-sm transition-all';
+    });
+  });
+</script></main></div></body></html>
